@@ -173,3 +173,19 @@ body {
   overflow-wrap: break-word;
   width: 85%;
 }
+
+.base .article a.download {
+  font-size: .7em;
+  display: block;
+  width: 11.74em;
+  color: var(--content-text-color);
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: .65em;
+  background-color: var(--flexoki-paper);
+  padding: .45em;
+  padding-left: .59em;
+  text-decoration: none;
+  border-color: var(--content-text-color);
+  margin: -2.9em 6.4em .4em auto; 
+}
